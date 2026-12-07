@@ -59,6 +59,7 @@ This repository maintains a paper list on **robustness of RAG**: attack objectiv
 * [[<ins>arxiv</ins>](https://arxiv.org/abs/2507.23229)] Fine-Grained Privacy Extraction from Retrieval-Augmented Generation Systems via Knowledge Asymmetry Exploitation. — Yufei Chen, Yao Wang, Haibin Zhang, and Tao Gu. `2025`
 * [[<ins>arxiv</ins>](https://arxiv.org/abs/2411.01705)] Data Extraction Attacks in Retrieval-Augmented Generation via Backdoors. — Yuefeng Peng, Junda Wang, Hong Yu, and Amir Houmansadr. `2025`
 * [[<ins>arxiv</ins>](https://arxiv.org/abs/2408.04870)] ConfusedPilot: Confused Deputy Risks in RAG-Based LLMs. — Ayush RoyChowdhury, Mulong Luo, Prateek Sahu, Sarbartha Banerjee, and Mohit Tiwari. `2024`
+* [[<ins>ICLR'26</ins>](https://openreview.net/search?term=Silent%20Leaks%3A%20Implicit%20Knowledge%20Extraction%20Attack%20on%20RAG%20Systems)] Silent Leaks: Implicit Knowledge Extraction Attack on RAG Systems — *ICLR 2026*. `2026`
 
 #### Accuracy Attacks
 
@@ -76,7 +77,7 @@ This repository maintains a paper list on **robustness of RAG**: attack objectiv
 * [[<ins>arxiv</ins>](https://arxiv.org/abs/2402.07867)] PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models. — Wei Zou, Runpeng Geng, Binghui Wang, and Jinyuan Jia. `2024`
 * [[<ins>arxiv</ins>](https://aclanthology.org/2025.findings-acl.222/)] Corpus Poisoning via Approximate Greedy Gradient Descent. — Jinyan Su, Preslav Nakov, and Claire Cardie. `2025`
 * [[<ins>arxiv</ins>](https://arxiv.org/abs/2505.06579)] PoisonCraft: Practical Poisoning of Retrieval-Augmented Generation for Large Language Models. — Yangguang Shao, Xinjie Lin, Haozheng Luo, Chengshang Hou, Gang Xiong, Jiahao Yu, and Junzheng Shi. `2025`
-* [[<ins>arxiv</ins>](https://arxiv.org/abs/2510.00586)] Eyes-on-Me: Scalable RAG Poisoning Through Transferable Attention-Steering Attractors. — Yen-Shan Chen, Sian-Yao Huang, Cheng-Lin Yang, and Yun-Nung Chen. `2025`
+* [[<ins>arxiv</ins>](https://arxiv.org/abs/2510.00586)] Eyes-on-Me: Scalable RAG Poisoning Through Transferable Attention-Steering Attractors. — Yen-Shan Chen, Sian-Yao Huang, Cheng-Lin Yang, and Yun-Nung Chen. *ICML 2026*. `2026`
 * [[<ins>arxiv</ins>](https://arxiv.org/abs/2508.03110)] Token-Level Precise Attack on RAG: Searching for the Best Alternatives to Mislead Generation. — Zizhong Li, Haopeng Zhang, and Jiawei Zhang. `2025`
 * [[<ins>arxiv</ins>](https://arxiv.org/abs/2506.06151)] Joint-GCG: Unified Gradient-Based Poisoning Attacks on Retrieval-Augmented Generation Systems. — Haowei Wang, Rupeng Zhang, Junjie Wang, Mingyang Li, Yuekai Huang, Dandan Wang, and Qing Wang. `2025`
 * [[<ins>arxiv</ins>](https://arxiv.org/abs/2504.21680)] Hoist with His Own Petard: Inducing Guardrails to Facilitate Denial-of-Service Attacks on Retrieval-Augmented Generation of LLMs. — Pan Suo, Yu-Ming Shang, San-Chuan Guo, and Xi Zhang. `2025`
@@ -94,6 +95,9 @@ This repository maintains a paper list on **robustness of RAG**: attack objectiv
 * [[<ins>arxiv</ins>](https://aclanthology.org/2024.emnlp-main.96/)] Glue Pizza and Eat Rocks—Exploiting Vulnerabilities in Retrieval-Augmented Generative Models. — Zhen Tan, Chengshuai Zhao, Raha Moraffah, Yifan Li, Song Wang, Jundong Li, Tianlong Chen, and Huan Liu. `2024`
 * [[<ins>arxiv</ins>](https://arxiv.org/abs/2508.18652)] UniC-RAG: Universal Knowledge Corruption Attacks to Retrieval-Augmented Generation. — Runpeng Geng, Yanting Wang, Ying Chen, and Jinyuan Jia. `2025`
 * [[<ins>arxiv</ins>](https://arxiv.org/abs/2503.21315)] Tricking Retrievers with Influential Tokens: An Efficient Black-Box Corpus Poisoning Attack. — Cheng Wang, Yiwei Wang, Yujun Cai, and Bryan Hooi. `2025`
+* [[<ins>NeurIPS'25</ins>](https://openreview.net/search?term=NeuroGenPoisoning%3A%20Neuron-Guided%20Attacks%20on%20Retrieval-Augmented%20Generation%20of%20LLM%20via%20Genetic%20Optimization%20of%20External%20Knowledge)] NeuroGenPoisoning: Neuron-Guided Attacks on Retrieval-Augmented Generation of LLM via Genetic Optimization of External Knowledge — *NeurIPS 2025*. `2025`
+* [[<ins>ICML'26</ins>](https://openreview.net/search?term=Reranker%20Helps%2C%20but%20Not%20Enough%3A%20Towards%20Strong%20Poisoning%20Attacks%20Against%20Retrieval-Augmented%20Generation)] Reranker Helps, but Not Enough: Towards Strong Poisoning Attacks Against Retrieval-Augmented Generation — *ICML 2026*. `2026`
+* [[<ins>ICML'26</ins>](https://openreview.net/search?term=Someone%20Hid%20It%21%3A%20Query-Agnostic%20Black-Box%20Attacks%20on%20LLM-Based%20Retrieval)] "Someone Hid It!": Query-Agnostic Black-Box Attacks on LLM-Based Retrieval — *ICML 2026*. `2026`
 
 #### Fairness Attacks
 
@@ -116,16 +120,24 @@ This repository maintains a paper list on **robustness of RAG**: attack objectiv
 * [[<ins>arxiv</ins>](https://doi.org/10.1109/OPTIM-ACEMP62776.2025.11075247)] Disrupting Large Language Models with Hidden Prompt Injection Attacks Embedded in HTML Pages. — Ionuț-Vlăduț Dinu, Gabriel-Mihail Danciu, Raul Cristian Vintilă, and Titus-Constantin Bălan. `2025`
 * [[<ins>arxiv</ins>](https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=DeRAG%20Decentralized%20Multi-Source%20RAG%20System)] DeRAG: Decentralized Multi-Source RAG System with Optimized Pyth Network. — Junwei Yu and Hiroyuki Sato. `2024`
 * [[<ins>arxiv</ins>](https://arxiv.org/abs/2510.06823)] Exposing Citation Vulnerabilities in Generative Engines. — Riku Mochizuki, Shusuke Komatsu, Souta Noguchi, and Kazuto Ataka. `2026`
+* [[<ins>ICLR'26</ins>](https://openreview.net/search?term=Micro-Macro%20Retrieval%3A%20Reducing%20Long-Form%20Hallucination%20in%20Large%20Language%20Models)] Micro-Macro Retrieval: Reducing Long-Form Hallucination in Large Language Models — *ICLR 2026*. `2026`
+* [[<ins>ICML'26</ins>](https://openreview.net/search?term=ParisKV%3A%20Fast%20and%20Drift-Robust%20KV-Cache%20Retrieval%20for%20Long-Context%20LLMs)] ParisKV: Fast and Drift-Robust KV-Cache Retrieval for Long-Context LLMs — *ICML 2026*. `2026`
+* [[<ins>NeurIPS'25</ins>](https://openreview.net/search?term=Towards%20Robust%20Uncertainty%20Calibration%20for%20Composed%20Image%20Retrieval)] Towards Robust Uncertainty Calibration for Composed Image Retrieval — *NeurIPS 2025*. `2025`
+* [[<ins>ICLR'26</ins>](https://openreview.net/search?term=Robust%20Test-time%20Video-Text%20Retrieval%3A%20Benchmarking%20and%20Adapting%20for%20Query%20Shifts)] Robust Test-time Video-Text Retrieval: Benchmarking and Adapting for Query Shifts — *ICLR 2026*. `2026`
 
 ##### Robust Training for Retrievers
 
 * [[<ins>arxiv</ins>](https://aclanthology.org/2021.naacl-main.466/)] RocketQA: An Optimized Training Approach to Dense Passage Retrieval for Open-Domain Question Answering. — Yingqi Qu, Yuchen Ding, Jing Liu, Kai Liu, Ruiyang Ren, Wayne Xin Zhao, Daxiang Dong, Hua Wu, and Haifeng Wang. `2021`
 * [[<ins>arxiv</ins>](https://arxiv.org/abs/2505.16967)] Hard Negatives, Hard Lessons: Revisiting Training Data Quality for Robust Information Retrieval with LLMs. — Nandan Thakur, Crystina Zhang, Xueguang Ma, and Jimmy Lin. `2025`
 * [[<ins>arxiv</ins>](https://arxiv.org/abs/2306.10348)] Typo-Robust Representation Learning for Dense Retrieval. — Panuthep Tasawong, Wuttikorn Ponwitayarat, Peerat Limkonchotiwat, Can Udomcharoenchaikit, Ekapol Chuangsuwanich, and Sarana Nutanong. `2023`
+* [[<ins>ICML'26</ins>](https://openreview.net/search?term=Learning%20with%20Admissibility%3A%20Robust%20Fuzzy%20Hashing%20for%20Cross-Modal%20Retrieval%20with%20Noisy%20Labels)] Learning with Admissibility: Robust Fuzzy Hashing for Cross-Modal Retrieval with Noisy Labels — *ICML 2026*. `2026`
+* [[<ins>ICML'26</ins>](https://openreview.net/search?term=Robust%20Self-reflective%20Hashing%20for%20Cross-modal%20Retrieval%20with%20Noisy%20Label)] Robust Self-reflective Hashing for Cross-modal Retrieval with Noisy Label — *ICML 2026*. `2026`
+* [[<ins>ICML'26</ins>](https://openreview.net/search?term=Robust%20Cross-Modal%20Retrieval%20via%20Generative%20Semantic%20Refinement%20and%20Exclusion-Guided%20Adaptation)] Robust Cross-Modal Retrieval via Generative Semantic Refinement and Exclusion-Guided Adaptation — *ICML 2026*. `2026`
 
 #### Reranking-Stage Defenses
 
 * [[<ins>arxiv</ins>](https://aclanthology.org/2025.emnlp-main.1132/)] GRADA: Graph-Based Reranking Against Adversarial Documents Attack. — Jingjie Zheng, Aryo Pradipta Gema, Giwon Hong, Xuanli He, Pasquale Minervini, Youcheng Sun, and Qiongkai Xu. `2025`
+* [[<ins>ICML'26</ins>](https://openreview.net/search?term=Rethinking%20the%20Reranker%3A%20Boundary-Aware%20Evidence%20Selection%20for%20Robust%20Retrieval-Augmented%20Generation)] Rethinking the Reranker: Boundary-Aware Evidence Selection for Robust Retrieval-Augmented Generation — *ICML 2026*. `2026`
 
 #### Generation-Stage Defenses
 
@@ -138,6 +150,7 @@ This repository maintains a paper list on **robustness of RAG**: attack objectiv
 * [[<ins>arxiv</ins>](https://arxiv.org/abs/2506.04390)] Through the Stealth Lens: Rethinking Attacks and Defenses in RAG. — Sarthak Choudhary, Nils Palumbo, Ashish Hooda, Krishnamurthy Dj Dvijotham, and Somesh Jha. `2025`
 * [[<ins>arxiv</ins>](https://aclanthology.org/2025.findings-acl.1263/)] Safeguarding RAG Pipelines with GMTP: A Gradient-Based Masked Token Probability Method for Poisoned Document Detection. — San Kim, Jonghwi Kim, Yejin Jeon, and Gary Geunbae Lee. `2025`
 * [[<ins>arxiv</ins>](https://aclanthology.org/2025.emnlp-main.1738/)] Retrieval-Augmented Generation with Estimation of Source Reliability. — Jeongyeon Hwang, Junyoung Park, Hyejin Park, Dongwoo Kim, Sangdon Park, and Jungseul Ok. `2025`
+* [[<ins>ICLR'25</ins>](https://openreview.net/search?term=Provence%3A%20Efficient%20and%20Robust%20Context%20Pruning%20for%20Retrieval-Augmented%20Generation)] Provence: Efficient and Robust Context Pruning for Retrieval-Augmented Generation — *ICLR 2025*. `2025`
 
 ##### Proactive Defenses: Detection
 
@@ -147,6 +160,8 @@ This repository maintains a paper list on **robustness of RAG**: attack objectiv
 * [[<ins>arxiv</ins>](https://aclanthology.org/2024.findings-naacl.159/)] Why So Gullible? Enhancing the Robustness of Retrieval-Augmented Models Against Counterfactual Noise. — Giwon Hong, Jeonghwan Kim, Junmo Kang, Sung-Hyon Myaeng, and Joyce Jiyoung Whang. `2024`
 * [[<ins>arxiv</ins>](https://arxiv.org/abs/2507.15219)] PromptArmor: Simple Yet Effective Prompt Injection Defenses. — Tianneng Shi, Kaijie Zhu, Zhun Wang, Yuqi Jia, Will Cai, Weida Liang, Haonan Wang, Hend Alzahrani, Joshua Lu, Kenji Kawaguchi, Basel Alomair, Xuandong Zhao, William Yang Wang, Neil Gong, Wenbo Guo, and Dawn Song. `2025`
 * [[<ins>arxiv</ins>](https://arxiv.org/abs/2308.14132)] Detecting Language Model Attacks with Perplexity. — Gabriel Alon and Michael Kamfonas. `2023`
+* [[<ins>ICLR'25</ins>](https://openreview.net/search?term=ReDeEP%3A%20Detecting%20Hallucination%20in%20Retrieval-Augmented%20Generation%20via%20Mechanistic%20Interpretability)] ReDeEP: Detecting Hallucination in Retrieval-Augmented Generation via Mechanistic Interpretability — *ICLR 2025*. `2025`
+* [[<ins>ICLR'26</ins>](https://openreview.net/search?term=LUMINA%3A%20Detecting%20Hallucinations%20in%20RAG%20System%20with%20Context%E2%80%93Knowledge%20Signals)] LUMINA: Detecting Hallucinations in RAG System with Context–Knowledge Signals — *ICLR 2026*. `2026`
 
 ##### Passive Defenses: Robust Reasoning and Generation
 
@@ -168,6 +183,7 @@ This repository maintains a paper list on **robustness of RAG**: attack objectiv
 * [[<ins>arxiv</ins>](https://aclanthology.org/2025.acl-long.261/)] RPO: Retrieval Preference Optimization for Robust Retrieval-Augmented Generation. — Shi-Qi Yan, Quan Liu, and Zhen-Hua Ling. `2025`
 * [[<ins>arxiv</ins>](https://openreview.net/search?term=To%20Trust%20or%20Not%20to%20Trust)] To Trust or Not to Trust? Enhancing Large Language Models' Situated Faithfulness to External Contexts. — Yukun Huang, Sanxing Chen, Hongyi Cai, and Bhuwan Dhingra. `2025`
 * [[<ins>arxiv</ins>](https://openreview.net/forum?id=4at3O4z8dB)] InstructRAG: Instructing Retrieval-Augmented Generation via Self-Synthesized Rationales. — Zhepei Wei, Wei-Lin Chen, and Yu Meng. `2025`
+* [[<ins>ICML'26</ins>](https://openreview.net/search?term=Train%20for%20Truth%2C%20Keep%20the%20Skills%3A%20Binary%20Retrieval-Augmented%20Reward%20Mitigates%20Hallucinations)] Train for Truth, Keep the Skills: Binary Retrieval-Augmented Reward Mitigates Hallucinations — *ICML 2026*. `2026`
 
 #### Traceback / Attribution Defenses
 
@@ -189,6 +205,7 @@ This repository maintains a paper list on **robustness of RAG**: attack objectiv
 * [[<ins>arxiv</ins>](https://aclanthology.org/2025.acl-short.16/)] KnowShiftQA: How Robust Are RAG Systems When Textbook Knowledge Shifts in K-12 Education? — Tianshi Zheng, Weihan Li, Jiaxin Bai, Weiqi Wang, and Yangqiu Song. `2025`
 * [[<ins>arxiv</ins>](https://arxiv.org/abs/2603.19281)] URAG: A Benchmark for Uncertainty Quantification in Retrieval-Augmented Large Language Models. — Vinh Nguyen, Cuong Dang, Jiahao Zhang, Hoa Tran, Minh Tran, Trinh Chau, Thai Le, Lu Cheng, and Suhang Wang. `2026`
 * [[<ins>arxiv</ins>](https://aclanthology.org/2025.coling-main.669/)] Does RAG Introduce Unfairness in LLMs? Evaluating Fairness in Retrieval-Augmented Generation Systems. — Xuyang Wu, Shuowei Li, Hsin-Tai Wu, Zhiqiang Tao, and Yi Fang. `2025`
+* [[<ins>NeurIPS'25</ins>](https://openreview.net/search?term=Worse%20than%20Zero-shot%3F%20A%20Fact-Checking%20Dataset%20for%20Evaluating%20the%20Robustness%20of%20RAG%20Against%20Misleading%20Retrievals)] Worse than Zero-shot? A Fact-Checking Dataset for Evaluating the Robustness of RAG Against Misleading Retrievals — *NeurIPS 2025*. `2025`
 
 ---
 
@@ -202,6 +219,7 @@ This repository maintains a paper list on **robustness of RAG**: attack objectiv
 #### Mechanistic Explanations
 
 * [[<ins>arxiv</ins>](https://arxiv.org/abs/2410.16090)] Analysing the Residual Stream of Language Models Under Knowledge Conflicts. — Yu Zhao, Xiaotang Du, Giwon Hong, Aryo Pradipta Gema, Alessio Devoto, Hongru Wang, Xuanli He, Kam-Fai Wong, and Pasquale Minervini. `2025`
+* [[<ins>ICLR'25</ins>](https://openreview.net/search?term=ReDeEP%3A%20Detecting%20Hallucination%20in%20Retrieval-Augmented%20Generation%20via%20Mechanistic%20Interpretability)] ReDeEP: Detecting Hallucination in Retrieval-Augmented Generation via Mechanistic Interpretability — *ICLR 2025*. `2025`
 
 #### Structural Explanations
 
@@ -224,12 +242,15 @@ This repository maintains a paper list on **robustness of RAG**: attack objectiv
 * [[<ins>arxiv</ins>](https://arxiv.org/abs/2508.04276)] A Few Words Can Distort Graphs: Knowledge Poisoning Attacks on Graph-Based Retrieval-Augmented Generation of Large Language Models. — Jiayi Wen, Tianxin Chen, Zhirun Zheng, and Cheng Huang. `2025`
 * [[<ins>arxiv</ins>](https://arxiv.org/abs/2508.17222)] Exposing Privacy Risks in Graph Retrieval-Augmented Generation. — Jiale Liu, Jiahao Zhang, and Suhang Wang. `2025`
 * [[<ins>arxiv</ins>](https://arxiv.org/abs/2601.14662)] Query-Efficient Agentic Graph Extraction Attacks on GraphRAG Systems. — Shuhua Yang, Jiahao Zhang, Yilong Wang, Dongwon Lee, and Suhang Wang. `2026`
+* [[<ins>NeurIPS'26</ins>](https://openreview.net/search?term=When%20Poison%20Meets%20Structure%3A%20Topology-based%20Defense%20against%20Poisoning%20Attack%20on%20Graph-based%20Retrieval-Augmented%20Generation)] When Poison Meets Structure: Topology-based Defense against Poisoning Attack on Graph-based Retrieval-Augmented Generation — *NeurIPS 2026*. `2026`
 
 #### Multimodal RAG
 
 * [[<ins>arxiv</ins>](https://arxiv.org/abs/2505.23828)] Spa-VLM: Stealthy Poisoning Attacks on RAG-Based VLM. — Lei Yu, Yechao Zhang, Ziqi Zhou, Yang Wu, Wei Wan, Minghui Li, Shengshan Hu, Xiaobing Pei, and Jing Wang. `2025`
 * [[<ins>arxiv</ins>](https://arxiv.org/abs/2502.17832)] MM-PoisonRAG: Disrupting Multimodal RAG with Local and Global Poisoning Attacks. — Hyeonjeong Ha, Qiusi Zhan, Jeonghwan Kim, Dimitrios Bralios, Saikrishna Sanniboina, Nanyun Peng, Kai-Wei Chang, Daniel Kang, and Heng Ji. `2025`
 * [[<ins>arxiv</ins>](https://arxiv.org/abs/2601.17644)] Do Multimodal RAG Systems Leak Data? A Comprehensive Evaluation of Membership Inference and Image Caption Retrieval Attacks. — Ali Al-Lawati and Suhang Wang. `2026`
+* [[<ins>ICML'25</ins>](https://openreview.net/search?term=PoisonedEye%3A%20Knowledge%20Poisoning%20Attack%20on%20Retrieval-Augmented%20Generation%20based%20Large%20Vision-Language%20Models)] PoisonedEye: Knowledge Poisoning Attack on Retrieval-Augmented Generation based Large Vision-Language Models — *ICML 2025*. `2025`
+* [[<ins>NeurIPS'26</ins>](https://openreview.net/search?term=Train-free%20Data%20Poisoning%20Attack%20against%20Retrieval-augmented%20Diffusion%20Models)] Train-free Data Poisoning Attack against Retrieval-augmented Diffusion Models — *NeurIPS 2026*. `2026`
 
 #### Agentic and Tool-Augmented RAG
 
@@ -240,6 +261,11 @@ This repository maintains a paper list on **robustness of RAG**: attack objectiv
 * [[<ins>arxiv</ins>](https://openreview.net/forum?id=bKf6TiJ8L4)] AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents. — Edoardo Debenedetti, Jie Zhang, Mislav Balunovic, Luca Beurer-Kellner, Marc Fischer, and Florian Tramèr. `2024`
 * [[<ins>arxiv</ins>](https://aclanthology.org/2025.emnlp-demos.55/)] The Dangers of Indirect Prompt Injection Attacks on LLM-Based Autonomous Web Navigation Agents: A Demonstration. — Sam Johnson, Viet Pham, and Thai Le. `2025`
 * [[<ins>arxiv</ins>](https://openreview.net/forum?id=S1Bv3068Xt)] Can We Trust Embodied Agents? Exploring Backdoor Attacks Against Embodied LLM-Based Decision-Making Systems. — Ruochen Jiao, Shaoyuan Xie, Justin Yue, Takami Sato, Lixu Wang, Yixuan Wang, Qi Alfred Chen, and Qi Zhu. `2025`
+
+#### Retrieval-Augmented Models Beyond Text Generation
+
+* [[<ins>ICLR'26</ins>](https://openreview.net/search?term=RAEE%3A%20A%20Robust%20Retrieval-Augmented%20Early%20Exit%20Framework%20for%20Efficient%20Inference)] RAEE: A Robust Retrieval-Augmented Early Exit Framework for Efficient Inference — *ICLR 2026*. `2026`
+* [[<ins>NeurIPS'26</ins>](https://openreview.net/search?term=RAGBoost%3A%20Robust%20Tabular%20Learning%20via%20Retrieval-Augmented%20and%20Ancillary-Guided%20Gradient%20Boosting)] RAGBoost: Robust Tabular Learning via Retrieval-Augmented and Ancillary-Guided Gradient Boosting — *NeurIPS 2026*. `2026`
 
 ---
 
@@ -267,11 +293,34 @@ If you’re working on RAG robustness—attacks, defenses, evaluation, or anythi
 If you find this repository useful, please cite our survey:
 
 ```bibtex
-@article{ragrobustnesssurvey2026,
-  title   = {A Survey on RAG Robustness},
-  author  = {Anonymous},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
-  year    = {2026}
+@inproceedings{minh-etal-2026-retrieved,
+    title = "Retrieved But Not Reliable: A Survey on Attacks, and Defenses in Retrieval-Augmented Generation",
+    author = "Minh, Tran Ta Quang  and
+      Dang, Cuong  and
+      Nguyen, Tuc  and
+      Tran, Khanh-Tung  and
+      Huynh Nguyen, Minh  and
+      Trinh, Chau Nguyen To  and
+      Le, Kien  and
+      Long, Do Xuan  and
+      Zhang, Jiahao  and
+      Wang, Fali  and
+      Nguyen, Hoang D.  and
+      Le, Thanh  and
+      Wang, Suhang",
+    editor = "Lee, Hung-Yi  and
+      Dev, Sunipa  and
+      Li, Jessy  and
+      Elliott, Desmond",
+    booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2026",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.findings-emnlp.1269/",
+    doi = "10.18653/2026.findings-emnlp.1269",
+    pages = "26832--26855",
+    ISBN = "979-8-89176-462-0"
 }
 ```
 
